@@ -1,4 +1,3 @@
-## 관리자 admin API
 |기능|Method|URL|Request|response|
 |---|:---|:---:|---:|---:|
 |Admin 기수별 사용자 가져오기|내용 2|내용 3|내용 4|
