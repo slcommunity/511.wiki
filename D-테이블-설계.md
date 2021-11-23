@@ -1,0 +1,1 @@
+![테이블 설계](https://user-images.githubusercontent.com/91429710/142980465-82a3acdb-15c1-4178-8df4-3b6e908c7669.png)
