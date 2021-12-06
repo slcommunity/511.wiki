@@ -20,4 +20,4 @@
 | 기능        | Method | URL                                                                    | Request                        | Response                                               |
 |--------------|--------|------------------------------------------------------------------------------|--------------------------------|------------------------------------------------------|
 | 내가 쓴 글  | GET| /my-boards                 | 로그인 JWT                               | List \<BoardResponseDto> |
-| 내가 쓴 댓글 | GET    | my-comments               |     로그인 JWT                       | List \<CommentResponseDto> |
+| 내가 쓴 댓글 | GET    | /my-comments               |     로그인 JWT                       | List \<CommentResponseDto> |
