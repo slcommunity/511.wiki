@@ -1,15 +1,13 @@
-|기능|Method|URL|Request|response|
-|---|:---|:---:|---:|---:|
-|Admin 기수별 사용자 가져오기|GET|/admin/user/turn|turn|List\<User>
-|Admin 기수 생성|POST|/admin/turn|turn|turn(Int)
-|Admin 기수 삭제|DELETE|/admin/turn|turn|turn(int)
-|Admin 기수 수정|PUT|/admin/turn|turn, turn|message
-|Admin 발제모음 생성|POST|/admin/presentation|pre, pre|message
-|Admin 발제모음 삭제|DELETE|/admin/presentation|pre|message
-|Admin 발제모음 수정|PUT|/admin/presentation|pre|message
-|Admin 타임어택 생성|POST|/admin/weeklytest|title/url|message
-|Admin 타임어택 삭제|DELETE|/admin/weeklytest|title|message
-|Admin 타임어택 수정|PUT|/admin/weeklytest|title/url, url|message
-|Admin 게시판 글 삭제|DELETE|/admin/board/{idx}|idx|message
-|Admin 게시판 댓글 삭제|DELETE|/admin/board/{idx}|idx|message
+| 기능      | Method | URL                                                                    | Request                        | Response                                               |
+|-----------|--------|------------------------------------------------------------------------|--------------------------------|--------------------------------------------------------|
+| 기수 탐색 | GET    | admin/turn                                                             |                                | { data:List<turn> }                                    |
+| 기수 생성 | POST   | admin/turn/{turnName}                                                  | turnName                       | idx                                                    |
+| 기수 수정 | PUT    | admin/turn                                                             | { "oldTurn":"", "newTurn":"" } | idx                                                    |
+| 기수 삭제 | DELETE | admin/turn/{turnName}                                                  | turnName                       | idx                                                    |
+| URL 탐색  | GET    | admin/url/{url}                                                        | turn                           | { data: List<url,  urlName,   urlSection> }            |
+| URL 생성  | POST   | admin/url? urlName=""& url=""& turn=""& urlSection=""                  |                                | url                                                    |
+| URL 수정  | PUT    | admin/url? fromUrlName=""& fromUrl=""& toUrlName=""& toUrl=""& turn="" |                                | url                                                    |
+| URL 삭제  | DELETE | admin/url? urlName=""& url=""& turn=""& urlSection=""                  |                                | url                                                    |
+| User 탐색 | GET    | admin/user? userTurnInfo=""& curPage=""& searchWord=""                 |                                | { count: "" data: List<username, name, blog, github> } |
+| User 삭제 | DELETE | user/{userId}                                                          | userId                         | username                                               |
 <br>
