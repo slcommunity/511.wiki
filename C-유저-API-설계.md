@@ -1,9 +1,23 @@
-|기능|Method|URL|Request|response|
-|---|:---|:---:|---:|---:|
-|회원가입|POST|/signup|{<br>“id” : “  “,<br>“password” : “  “,<br>“name“ : “  “,<br>“blog” : “  “,<br>“github” : “  “,<br>“turn” : “  “<br>}|{<br>“msg” : “회원가입 성공여부”<br>}
-|로그인|POST|/login|{<br>“id” : “  “,<br>“password” : “  “<br>}|{<br>“msg” : “로그인 성공 여부”<br>}
-|ID출석체크|POST|/signup/check|{<br>“id” : “  “<br>}
-|중복 여부 
-|마이페이지|GET|/users/{userId}|내용 12|유저 정보
-|수정페이지|PUT|/users/{userId}|{<br>“id” : “  “,<br>“password” : “  “,<br>“name“ : “  “,<br>“blog” : “  “,<br>“github” : “  “,<br>“turn” : “  “<br>}|{<br>“msg” : “정보수정 성공 여부”<br>}
-|기수별사용자|GET|/users/{turn}|내용 12|List \<User>
+# USER API
+| 기능        | Method | URL                                                                    | Request                        | Response                                               |
+|--------------|--------|------------------------------------------------------------------------------|--------------------------------|------------------------------------------------------|
+| 로그인    | POST    | /sign-in                                                              |{<br>"username": "아이디",<br>"password": "비밀번호"<br>}    | {<br>“msg” : “로그인 성공 여부”<br>}                           |
+| 회원가입  | POST    | /sign-up                                                              | 유저 정보                       | {<br>“msg” : “회원가입 성공여부”<br>}                                                   |
+| 회원 정보 | GET    | /user/info/{username}                                                            |          | {<br>유저 정보<br>}                                                    |
+| 회원 정보 수정 | PUT | /user/info                                                  | 로그인 JWT, 변경할 유저 정보          | {<br>“msg” : “수정 성공 여부”<br>}                                                   |
+| ID 중복 확인  | GET    | /user/check/{username}                                                        |                           | {<br>“msg” : “중복 여부”<br>}            |
+
+
+<br><br>
+# 멤버카드
+| 기능        | Method | URL                                                                    | Request                        | Response                                               |
+|--------------|--------|------------------------------------------------------------------------------|--------------------------------|------------------------------------------------------|
+| 멤버카드 전체  | GET | /users                 |                                |    List \<User>    |
+| 멤버카드 이름 검색  | GET | /users/{searchName}    |                            |List \<User>|
+
+<br><br>
+# 내가 쓴 글/댓글
+| 기능        | Method | URL                                                                    | Request                        | Response                                               |
+|--------------|--------|------------------------------------------------------------------------------|--------------------------------|------------------------------------------------------|
+| 내가 쓴 글  | GET| /my-boards                 | 로그인 JWT                               | List \<BoardResponseDto> |
+| 내가 쓴 댓글 | GET    | my-comments               |     로그인 JWT                       | List \<CommentResponseDto> |
