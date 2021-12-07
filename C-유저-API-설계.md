@@ -5,7 +5,7 @@
 | 회원가입  | POST    | /user/sign-up                                                              | 유저 정보                       | {<br>“msg” : “회원가입 성공여부”<br>}                                                   |
 | 회원 정보 | GET    | /user/{username}                                                            |          | {<br>유저 정보<br>}                                                    |
 | 회원 정보 수정 | PUT | /user                                                  | 로그인 JWT, 변경할 유저 정보          | {<br>“msg” : “수정 성공 여부”<br>}                                                   |
-| ID 중복 확인  | GET    | /user/id/{username}                                                        |                           | {<br>“msg” : “중복 여부”<br>}            |
+| ID 중복 확인  | GET    | /user/validation/username/{username}                                                        |                           | {<br>“msg” : “중복 여부”<br>}            |
 
 
 <br><br>
