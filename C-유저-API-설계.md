@@ -4,7 +4,7 @@
 | 로그인    |POST| /user/sign-in|{<br>"username": "아이디",<br>"password": "비밀번호"<br>} | {<br>“msg” : “로그인 성공 여부”<br>}|
 | 회원가입  |POST| /user/sign-up|{<br>username: ID,<br>name: 이름,<br>password: PW,<br>blog: 블로그 링크,<br>github: 깃헙 링크,<br>turn: 기수<br>}| {<br>“msg” : “회원가입 성공여부”<br>}|
 | 회원 정보 |GET| /user/{username} ||{<br>username: ID,<br>name: 이름,<br>password: PW,<br>blog: 블로그 링크,<br>github: 깃헙 링크<br>,image: S3 이미지 링크}|
-| 회원 정보 수정 |PUT|/user| 로그인 JWT, 변경할 유저 정보 |{<br>“msg” : “수정 성공 여부”<br>}|
+| 회원 정보 수정 |PUT|/user|Request Header<br>Authoriztion: Bearar + JWT|{<br>“msg” : “수정 성공 여부”<br>}|
 | ID 중복 확인  |GET| /user/validation/username/{username}|   |{<br>“msg” : “중복 여부”<br>}|
 
 
