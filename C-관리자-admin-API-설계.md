@@ -7,7 +7,7 @@
 | 공지 탐색  | GET    | admin/notice/{url}              | turn                           | { data: List<url,  urlName,   urlSection> }                    |
 | 공지 생성  | POST   | admin/notice                    | {"urlName":"공지이름", "url":"url", "urlSection":"발제or타임어택"}                 | url                                                    |
 | 공지 수정  | PUT    | admin/notice                    |{"fromUrlName":"이전공지이름", "fromUrl":"이전url", "toUrlName":"바꿀공지이름", "toUrl":"바꿀url" "turn":"기수"}| url                                                    |
-| 공지 삭제  | DELETE | admin/notice                   |"urlName":"공지이름", "url":"", "turn": "기수", "urlSection":""}       | url                                                    |
-| User 탐색 | GET    | admin/user                     | "userTurnInfo":"", "curPage":"", "searchWord":""}         | { count: '' data: List<userName, name, blog, github> } |
+| 공지 삭제  | DELETE | admin/notice                   |"urlName":"공지이름", "url":"url", "turn": "기수", "urlSection":"발제or타임어택"}       | url                                                    |
+| User 탐색 | GET    | admin/user                     | "userTurnInfo":"유저의 기수", "curPage":"현재페이지", "searchWord":"검색할이름"}         | { count: '' data: List<userName, name, blog, github> } |
 | User 삭제 | DELETE | admin/{userid}                  | userid                                                   | username                                               |
 <br>
