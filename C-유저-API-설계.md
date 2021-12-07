@@ -1,11 +1,11 @@
 # USER API
 | 기능        | Method | URL                                                                    | Request                        | Response                                               |
 |--------------|--------|------------------------------------------------------------------------------|--------------------------------|------------------------------------------------------|
-| 로그인    | POST    | /sign-in                                                              |{<br>"username": "아이디",<br>"password": "비밀번호"<br>}    | {<br>“msg” : “로그인 성공 여부”<br>}                           |
-| 회원가입  | POST    | /sign-up                                                              | 유저 정보                       | {<br>“msg” : “회원가입 성공여부”<br>}                                                   |
-| 회원 정보 | GET    | /users/info/{username}                                                            |          | {<br>유저 정보<br>}                                                    |
-| 회원 정보 수정 | PUT | /users/info                                                  | 로그인 JWT, 변경할 유저 정보          | {<br>“msg” : “수정 성공 여부”<br>}                                                   |
-| ID 중복 확인  | GET    | /users/check/{username}                                                        |                           | {<br>“msg” : “중복 여부”<br>}            |
+| 로그인    | POST    | /user/sign-in                                                              |{<br>"username": "아이디",<br>"password": "비밀번호"<br>}    | {<br>“msg” : “로그인 성공 여부”<br>}                           |
+| 회원가입  | POST    | /user/sign-up                                                              | 유저 정보                       | {<br>“msg” : “회원가입 성공여부”<br>}                                                   |
+| 회원 정보 | GET    | /user/{username}                                                            |          | {<br>유저 정보<br>}                                                    |
+| 회원 정보 수정 | PUT | /user                                                  | 로그인 JWT, 변경할 유저 정보          | {<br>“msg” : “수정 성공 여부”<br>}                                                   |
+| ID 중복 확인  | GET    | /user/id/{username}                                                        |                           | {<br>“msg” : “중복 여부”<br>}            |
 
 
 <br><br>
@@ -19,5 +19,5 @@
 # 내가 쓴 글/댓글
 | 기능        | Method | URL                                                                    | Request                        | Response                                               |
 |--------------|--------|------------------------------------------------------------------------------|--------------------------------|------------------------------------------------------|
-| 내가 쓴 글  | GET| /my-boards                 | 로그인 JWT                               | List \<BoardResponseDto> |
-| 내가 쓴 댓글 | GET    | /my-comments               |     로그인 JWT                       | List \<CommentResponseDto> |
+| 내가 쓴 글  | GET| /user/boards                 | 로그인 JWT                               | List \<BoardResponseDto> |
+| 내가 쓴 댓글 | GET    | /user/comments               |     로그인 JWT                       | List \<CommentResponseDto> |
