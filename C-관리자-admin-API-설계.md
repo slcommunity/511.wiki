@@ -7,7 +7,7 @@
 | 공지 탐색  | GET    | admin/notice/{url}                            | turn                           | { data: List<url,  urlName,   urlSection> }            |
 | 공지 생성  | POST   | admin/notice                                  | {"urlName":"", "url":"", "urlSection":""}                 | url                                                    |
 | 공지 수정  | PUT    | admin/notice                                  |{"fromUrlName":"", "fromUrl":"", "toUrlName":"", "turn":""}| url                                                    |
-| 공지 삭제  | DELETE | admin/url                                     |"urlName":"", "url":"", "turn": "", "urlSection":""}       | url                                                    |
+| 공지 삭제  | DELETE | admin/notice                                     |"urlName":"", "url":"", "turn": "", "urlSection":""}       | url                                                    |
 | User 탐색 | GET    | admin/user                                     | "userTurnInfo":"", "curPage":"", "searchWord":""}         | { count: '' data: List<userName, name, blog, github> } |
 | User 삭제 | DELETE | admin/{userid}                                 | userid                                                   | username                                               |
 <br>
