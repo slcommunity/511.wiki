@@ -9,7 +9,7 @@
 
 
 ## 💻팀 매일 회고 링크
-<https://www.notion.so/511-6fa7c25342d549cda5321849a9336844>
+[Notion Link](https://www.notion.so/511-6fa7c25342d549cda5321849a9336844)
 
 ## 테이블 설계
 [ERD](https://www.erdcloud.com/d/raehfBTNfcv8aRkBC)
